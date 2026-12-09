@@ -249,24 +249,32 @@
   </a>
   <script>
     lucide.createIcons();
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const menu = document.getElementById('mobile-menu');
-    const openIcon = document.getElementById('menu-icon-open');
-    const closeIcon = document.getElementById('menu-icon-close');
+
+    const menuBtn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+
     function closeMenu() {
       menu.classList.add('hidden');
-      openIcon.classList.remove('hidden');
-      closeIcon.classList.add('hidden');
       menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Abrir menu');
+      menuBtn.innerHTML = '<i data-lucide="menu" class="h-5 w-5"></i>';
+      lucide.createIcons();
     }
+
     menuBtn.addEventListener('click', () => {
       const opening = menu.classList.contains('hidden');
-      menu.classList.toggle('hidden');
-      openIcon.classList.toggle('hidden', opening);
-      closeIcon.classList.toggle('hidden', !opening);
+      menu.classList.toggle('hidden', !opening);
       menuBtn.setAttribute('aria-expanded', String(opening));
+      menuBtn.setAttribute('aria-label', opening ? 'Fechar menu' : 'Abrir menu');
+      menuBtn.innerHTML = opening
+        ? '<i data-lucide="x" class="h-5 w-5"></i>'
+        : '<i data-lucide="menu" class="h-5 w-5"></i>';
+      lucide.createIcons();
     });
-    document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', closeMenu));
+
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
   </script>
 </body>
 </html>
