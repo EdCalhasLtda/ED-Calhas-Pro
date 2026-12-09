@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Aprenda como instalar a Tampa Protetora de Cabeça de Parafuso ED Calhas.">
+  <link rel="icon" type="image/x-icon" href="./ed-logo.ico">
+  <title>ED Calhas Pro | Instalação</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          brand: { 400:'#fb923c', 500:'#f97316', 600:'#ea580c' },
+          ink: { 950:'#09090b', 900:'#111114', 800:'#1b1b20', 700:'#29292f' }
+        },
+        fontFamily: { sans:['Inter','system-ui','sans-serif'] }
+      }}
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root { color-scheme: dark; }
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: Inter, system-ui, sans-serif; }
+    .dot-bg { background-image: radial-gradient(rgba(249,115,22,.22) 1px, transparent 1px); background-size:22px 22px; }
+    .hero-glow { background: radial-gradient(ellipse at 75% 48%, rgba(249,115,22,.16), transparent 48%); }
+    .orange-shadow { box-shadow: 0 16px 45px rgba(249,115,22,.17); }
+    .safe-bottom { padding-bottom:max(1rem,env(safe-area-inset-bottom)); }
+    .mobile-nav a { min-height:44px; display:flex; align-items:center; }
+    .step-card { transition:transform .2s ease,border-color .2s ease; }
+    .step-card:hover { transform:translateY(-3px); border-color:rgba(249,115,22,.55); }
+    @media (prefers-reduced-motion:no-preference) {
+      .rise { animation:rise .7s ease both; }
+      @keyframes rise { from {opacity:0;transform:translateY(14px)} to {opacity:1;transform:translateY(0)} }
+    }
+  </style>
+</head>
+<body class="bg-ink-950 text-white antialiased selection:bg-brand-500 selection:text-black">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-ink-950/90 backdrop-blur-xl">
+    <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="./index.html" class="flex min-w-0 items-center gap-2.5" aria-label="ED Calhas - início">
+        <img src="./Logo.png" alt="Logo ED Calhas" class="h-9 w-auto max-w-[74px] object-contain">
+        <span class="border-l border-white/15 pl-2.5 leading-tight">
+          <strong class="block text-[17px] font-black tracking-[.08em]">ED <span class="text-brand-500">CALHAS</span></strong>
+          <span class="block text-[9px] font-bold uppercase tracking-[.22em] text-zinc-400">Direto da fábrica</span>
+        </span>
+      </a>
+      <button id="menuBtn" class="grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-white lg:hidden"
+              aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+      <nav class="hidden items-center gap-5 text-sm font-semibold text-zinc-300 lg:flex">
+        <a class="hover:text-brand-400" href="./Sobre.html">Sobre</a>
+        <a class="hover:text-brand-400" href="./Cores.html">Cores</a>
+        <a class="text-brand-400" href="./Instalação.html">Instalação</a>
+        <a class="hover:text-brand-400" href="./Vantagens.html">Vantagens</a>
+        <a class="hover:text-brand-400" href="./Especificações.html">Especificações</a>
+        <a class="hover:text-brand-400" href="./Kits.html">Kits</a>
+        <a class="hover:text-brand-400" href="./Revenda.html">Revenda</a>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="mobile-nav hidden border-t border-white/10 bg-ink-900 px-4 pb-5 pt-2 lg:hidden">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-x-3">
+        <a href="./Sobre.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="building-2" class="h-4 w-4 text-brand-500"></i>Sobre</a>
+        <a href="./Cores.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="palette" class="h-4 w-4 text-brand-500"></i>Cores</a>
+        <a href="./Instalação.html" class="gap-2 border-b border-white/5 text-sm font-bold text-brand-400"><i data-lucide="wrench" class="h-4 w-4 text-brand-500"></i>Instalação</a>
+        <a href="./Vantagens.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="shield-check" class="h-4 w-4 text-brand-500"></i>Vantagens</a>
+        <a href="./Especificações.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="ruler" class="h-4 w-4 text-brand-500"></i>Especificações</a>
+        <a href="./Kits.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="package" class="h-4 w-4 text-brand-500"></i>Kits</a>
+        <a href="./Revenda.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="store" class="h-4 w-4 text-brand-500"></i>Revenda</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative isolate overflow-hidden hero-glow">
+      <div class="absolute inset-0 -z-10 dot-bg opacity-50"></div>
+      <div class="mx-auto max-w-7xl px-4 pb-12 pt-12 text-center sm:px-6 sm:pb-16 sm:pt-16 lg:px-8 lg:py-20">
+        <div class="rise mx-auto max-w-3xl">
+          <span class="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-3 py-2 text-[10px] font-extrabold uppercase tracking-[.15em] text-brand-400 sm:text-xs">
+            <i data-lucide="wrench" class="h-4 w-4"></i> Prático e rápido
+          </span>
+          <h1 class="text-[2.35rem] font-black leading-[1.06] tracking-[-.045em] sm:text-5xl lg:text-6xl">
+            Instalação da Tampa Protetora <span class="text-brand-500">de Parafuso.</span>
+          </h1>
+          <p class="mx-auto mt-5 max-w-2xl text-[15px] leading-7 text-zinc-300 sm:text-lg">
+            Aprenda como instalar o protetor de cabeça de parafuso ED Calhas de forma simples, rápida e eficiente.
+          </p>
+          <a href="#passo-a-passo" class="mt-7 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-brand-500 px-6 text-sm font-black text-black transition hover:bg-brand-400">
+            Ver passo a passo <i data-lucide="arrow-down" class="h-4 w-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="passo-a-passo" class="scroll-mt-20 border-y border-white/10 bg-ink-900 px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="mx-auto mb-9 max-w-2xl text-center sm:mb-12">
+          <p class="text-xs font-black uppercase tracking-[.22em] text-brand-500">Instalação descomplicada</p>
+          <h2 class="mt-3 text-2xl font-black tracking-tight sm:text-3xl md:text-4xl">Passo a passo da instalação</h2>
+          <div class="mx-auto mt-4 h-1 w-14 rounded-full bg-brand-500"></div>
+          <p class="mt-4 text-sm leading-7 text-zinc-400 sm:text-base">Assista ao vídeo e acompanhe as etapas para aplicar a Tampa Protetora.</p>
+        </div>
+
+        <div class="orange-shadow mx-auto mb-12 max-w-4xl overflow-hidden rounded-[24px] border border-white/10 bg-black sm:mb-16">
+          <div class="flex items-center gap-2 border-b border-white/10 bg-ink-950 px-4 py-3">
+            <span class="h-2 w-2 rounded-full bg-brand-500"></span>
+            <span class="text-xs font-bold text-zinc-300">Vídeo de instalação</span>
+          </div>
+          <video class="aspect-video w-full bg-black object-contain" controls preload="metadata" playsinline>
+            <source src="./Video.mp4" type="video/mp4">
+            Seu navegador não suporta a exibição deste vídeo.
+          </video>
+        </div>
+
+        <div class="mb-6 flex items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-black uppercase tracking-[.2em] text-brand-500">Em 4 etapas</p>
+            <h3 class="mt-2 text-xl font-black sm:text-2xl">Como fazer a aplicação</h3>
+          </div>
+          <span class="hidden rounded-full border border-white/10 px-4 py-2 text-xs font-bold text-zinc-400 sm:inline-flex">Fácil de aplicar</span>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 sm:gap-4">
+          <article class="step-card relative overflow-hidden rounded-2xl border border-white/10 bg-ink-950 p-5 sm:p-6">
+            <span class="absolute right-4 top-2 text-5xl font-black text-white/[.06]">01</span>
+            <span class="relative grid h-11 w-11 place-items-center rounded-xl bg-brand-500 text-lg font-black text-black">1</span>
+            <h4 class="relative mt-5 text-base font-black">Limpeza</h4>
+            <p class="relative mt-2 text-sm leading-6 text-zinc-400">Limpe a área ao redor da cabeça do parafuso, removendo poeira, graxa, óleo ou sujeira para melhor aderência.</p>
+          </article>
+          <article class="step-card relative overflow-hidden rounded-2xl border border-white/10 bg-ink-950 p-5 sm:p-6">
+            <span class="absolute right-4 top-2 text-5xl font-black text-white/[.06]">02</span>
+            <span class="relative grid h-11 w-11 place-items-center rounded-xl bg-brand-500 text-lg font-black text-black">2</span>
+            <h4 class="relative mt-5 text-base font-black">Aplicação do PU</h4>
+            <p class="relative mt-2 text-sm leading-6 text-zinc-400">Aplique um cordão de adesivo PU na área. A borda ondulada e a aba da Tampa Protetora ajudam a reter o selante.</p>
+          </article>
+          <article class="step-card relative overflow-hidden rounded-2xl border border-white/10 bg-ink-950 p-5 sm:p-6">
+            <span class="absolute right-4 top-2 text-5xl font-black text-white/[.06]">03</span>
+            <span class="relative grid h-11 w-11 place-items-center rounded-xl bg-brand-500 text-lg font-black text-black">3</span>
+            <h4 class="relative mt-5 text-base font-black">Encaixe</h4>
+            <p class="relative mt-2 text-sm leading-6 text-zinc-400">Posicione a Tampa Protetora centralizada sobre a cabeça do parafuso e pressione levemente para encaixar o protetor.</p>
+          </article>
+          <article class="step-card relative overflow-hidden rounded-2xl border border-white/10 bg-ink-950 p-5 sm:p-6">
+            <span class="absolute right-4 top-2 text-5xl font-black text-white/[.06]">04</span>
+            <span class="relative grid h-11 w-11 place-items-center rounded-xl bg-brand-500 text-lg font-black text-black">4</span>
+            <h4 class="relative mt-5 text-base font-black">Cura</h4>
+            <p class="relative mt-2 text-sm leading-6 text-zinc-400">Aguarde o tempo de cura indicado pelo fabricante do adesivo PU utilizado para a fixação completa.</p>
+          </article>
+        </div>
+
+        <aside class="mx-auto mt-7 flex max-w-4xl gap-3 rounded-2xl border border-brand-500/25 bg-brand-500/[.06] p-4 sm:mt-9 sm:gap-4 sm:p-5">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-500/25 bg-brand-500/10 text-brand-500">
+            <i data-lucide="info" class="h-5 w-5"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-black sm:text-base">Atenção durante a instalação</h3>
+            <p class="mt-1 text-xs leading-6 text-zinc-400 sm:text-sm">Para obter uma boa fixação, certifique-se de que a superfície esteja limpa e seca e utilize um adesivo PU adequado para a aplicação.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="border-t border-white/10 bg-ink-950 px-4 py-14 text-center sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-3xl">
+        <p class="text-xs font-black uppercase tracking-[.22em] text-brand-500">Pronto para instalar?</p>
+        <h2 class="mt-3 text-2xl font-black tracking-tight sm:text-3xl md:text-4xl">Tenha um acabamento profissional no seu telhado.</h2>
+        <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">Conheça nossas opções de kits e escolha a quantidade ideal para o seu projeto.</p>
+        <div class="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+          <a href="./Kits.html" class="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-brand-500 px-7 text-sm font-black text-black transition hover:bg-brand-400">
+            <i data-lucide="package" class="h-5 w-5"></i> Ver kits
+          </a>
+          <a href="https://wa.me/5511953991435?text=Ol%C3%A1%2C%20vim%20pelo%20site%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Tampa%20Protetora%20de%20Parafuso."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/[.04] px-7 text-sm font-bold text-white transition hover:border-brand-500 hover:text-brand-400">
+            <i data-lucide="message-circle" class="h-5 w-5"></i> Fale conosco
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="safe-bottom border-t border-white/10 bg-ink-950 px-4 py-7 sm:px-6">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./Logo.png" alt="ED Calhas" class="h-8 w-auto max-w-[68px] object-contain">
+        <span class="text-sm font-black tracking-widest">ED <span class="text-brand-500">CALHAS</span></span>
+      </a>
+      <p class="text-[11px] leading-5 text-zinc-500">© 2026 ED Calhas. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const opening = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(opening));
+      menuBtn.setAttribute('aria-label', opening ? 'Fechar menu' : 'Abrir menu');
+      menuBtn.innerHTML = opening
+        ? '<i data-lucide="x" class="h-5 w-5"></i>'
+        : '<i data-lucide="menu" class="h-5 w-5"></i>';
+      lucide.createIcons();
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Abrir menu');
+      menuBtn.innerHTML = '<i data-lucide="menu" class="h-5 w-5"></i>';
+      lucide.createIcons();
+    }));
+  </script>
+</body>
+</html>

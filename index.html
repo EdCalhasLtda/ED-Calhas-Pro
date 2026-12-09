@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="ED Calhas — Tampa Protetora de Cabeça de Parafuso em Aço Galvalume. Proteção, durabilidade e acabamento profissional direto da fábrica.">
+  <link rel="icon" type="image/x-icon" href="./ed-logo.ico">
+  <title>ED Calhas Pro | Início</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 400:'#fb923c', 500:'#f97316', 600:'#ea580c' },
+            ink: { 950:'#09090b', 900:'#111114', 800:'#1b1b20', 700:'#29292f' }
+          },
+          fontFamily: { sans:['Inter','system-ui','sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root { color-scheme: dark; }
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: Inter, system-ui, sans-serif; }
+    .dot-bg {
+      background-image: radial-gradient(rgba(249,115,22,.22) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .hero-glow {
+      background: radial-gradient(ellipse at 75% 48%, rgba(249,115,22,.16), transparent 48%);
+    }
+    .orange-shadow { box-shadow: 0 16px 45px rgba(249,115,22,.17); }
+    .glass { background: rgba(27,27,32,.78); backdrop-filter: blur(16px); }
+    .safe-bottom { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+    .mobile-nav a { min-height: 44px; display:flex; align-items:center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .rise { animation: rise .7s ease both; }
+      @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+    }
+  </style>
+</head>
+<body class="bg-ink-950 text-white antialiased selection:bg-brand-500 selection:text-black">
+  <!-- Barra superior -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-ink-950/90 backdrop-blur-xl">
+    <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="./index.html" class="flex min-w-0 items-center gap-2.5" aria-label="ED Calhas - início">
+        <img src="./Logo.png" alt="Logo ED Calhas" class="h-9 w-auto max-w-[74px] object-contain">
+        <span class="border-l border-white/15 pl-2.5 leading-tight">
+          <strong class="block text-[17px] font-black tracking-[.08em]">ED <span class="text-brand-500">CALHAS</span></strong>
+          <span class="block text-[9px] font-bold uppercase tracking-[.22em] text-zinc-400">Direto da fábrica</span>
+        </span>
+      </a>
+      <a href="https://wa.me/5511953991435?text=Olá, vim pelo site, gostaria de mais informações sobre a Tampa Protetora de Parafuso."
+         target="_blank" rel="noopener noreferrer"
+         class="hidden rounded-full bg-brand-500 px-4 py-2.5 text-xs font-extrabold text-black transition hover:bg-brand-400 sm:inline-flex">
+        Fale conosco
+      </a>
+      <button id="menuBtn" class="grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-white lg:hidden"
+              aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+      <nav class="hidden items-center gap-5 text-sm font-semibold text-zinc-300 lg:flex">
+        <a class="hover:text-brand-400" href="./Sobre.html">Sobre</a>
+        <a class="hover:text-brand-400" href="./Cores.html">Cores</a>
+        <a class="hover:text-brand-400" href="./Instalação.html">Instalação</a>
+        <a class="hover:text-brand-400" href="./Vantagens.html">Vantagens</a>
+        <a class="hover:text-brand-400" href="./Especificações.html">Especificações</a>
+        <a class="hover:text-brand-400" href="./Kits.html">Kits</a>
+        <a class="hover:text-brand-400" href="./Revenda.html">Revenda</a>
+      </nav>
+    </div>
+    <nav id="mobileMenu" class="mobile-nav hidden border-t border-white/10 bg-ink-900 px-4 pb-5 pt-2 lg:hidden">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-x-3">
+        <a href="./Sobre.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="building-2" class="h-4 w-4 text-brand-500"></i>Sobre</a>
+        <a href="./Cores.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="palette" class="h-4 w-4 text-brand-500"></i>Cores</a>
+        <a href="./Instalação.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="wrench" class="h-4 w-4 text-brand-500"></i>Instalação</a>
+        <a href="./Vantagens.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="shield-check" class="h-4 w-4 text-brand-500"></i>Vantagens</a>
+        <a href="./Especificações.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="ruler" class="h-4 w-4 text-brand-500"></i>Especificações</a>
+        <a href="./Kits.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="package" class="h-4 w-4 text-brand-500"></i>Kits</a>
+        <a href="./Revenda.html" class="gap-2 border-b border-white/5 text-sm text-zinc-200"><i data-lucide="store" class="h-4 w-4 text-brand-500"></i>Revenda</a>
+      </div>
+      <a href="https://wa.me/5511953991435?text=Olá, vim pelo site, gostaria de mais informações sobre a Tampa Protetora de Parafuso."
+         target="_blank" rel="noopener noreferrer"
+         class="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-brand-500 px-4 text-sm font-black text-black">
+        <i data-lucide="message-circle" class="h-4 w-4"></i> Solicitar orçamento
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero mobile-first -->
+    <section class="relative isolate overflow-hidden hero-glow">
+      <div class="absolute inset-0 -z-10 dot-bg opacity-50"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-7 px-4 pb-12 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:grid-cols-2 lg:gap-12 lg:px-8 lg:py-24">
+        <div class="rise order-1">
+          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-3 py-2 text-[10px] font-extrabold uppercase tracking-[.15em] text-brand-400 sm:text-xs">
+            <span class="h-2 w-2 rounded-full bg-brand-500 shadow-[0_0_12px_#f97316]"></span>
+            Soluções direto da fábrica
+          </div>
+          <h1 class="max-w-2xl text-[2.55rem] font-black leading-[1.04] tracking-[-.055em] sm:text-6xl lg:text-7xl">
+            Proteção que valoriza
+            <span class="mt-1 block text-brand-500">cada detalhe.</span>
+          </h1>
+          <p class="mt-5 max-w-xl text-[15px] leading-7 text-zinc-300 sm:text-lg">
+            Tampa Protetora de Cabeça de Parafuso em Aço Galvalume: mais proteção e um acabamento profissional para coberturas metálicas.
+          </p>
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+            <a href="https://wa.me/5511953991435?text=Olá, vim pelo site, gostaria de mais informações sobre a Tampa Protetora de Parafuso."
+               target="_blank" rel="noopener noreferrer"
+               class="orange-shadow flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-brand-500 px-6 text-sm font-black text-black transition hover:-translate-y-0.5 hover:bg-brand-400">
+              <i data-lucide="message-circle" class="h-5 w-5"></i> Solicitar orçamento
+            </a>
+            <a href="#produto" class="flex min-h-14 items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/[.04] px-6 text-sm font-bold text-white transition hover:bg-white/10">
+              Conhecer o produto <i data-lucide="arrow-down" class="h-4 w-4"></i>
+            </a>
+          </div>
+          <div class="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-xs font-semibold text-zinc-400">
+            <span class="flex items-center gap-2"><i data-lucide="factory" class="h-4 w-4 text-brand-500"></i> Direto da fábrica</span>
+            <span class="flex items-center gap-2"><i data-lucide="shield-check" class="h-4 w-4 text-brand-500"></i> Aço Galvalume</span>
+          </div>
+        </div>
+        <div class="rise order-2 mx-auto w-full max-w-[520px]">
+          <div class="relative overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-br from-ink-800 to-ink-950 p-3 shadow-2xl sm:p-5">
+            <div class="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-brand-500/15 blur-3xl"></div>
+            <div class="relative flex aspect-[1.12/1] items-center justify-center rounded-2xl bg-black/25 p-3 sm:aspect-square sm:p-6">
+              <img src="./Ficha.png" alt="Tampa Protetora de Cabeça de Parafuso ED Calhas" class="h-full w-full object-contain">
+            </div>
+            <div class="relative mt-3 flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/30 p-4">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-[.18em] text-brand-400">Linha profissional</p>
+                <p class="mt-1 text-sm font-extrabold text-white sm:text-base">Tampa Protetora</p>
+              </div>
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-500 text-black"><i data-lucide="shield-check" class="h-6 w-6"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios em faixa -->
+    <section class="border-y border-white/10 bg-ink-900">
+      <div class="mx-auto grid max-w-7xl grid-cols-3 divide-x divide-white/10 px-2 py-5 sm:px-6 sm:py-7 lg:px-8">
+        <div class="px-2 text-center">
+          <i data-lucide="shield" class="mx-auto h-5 w-5 text-brand-500 sm:h-6 sm:w-6"></i>
+          <p class="mt-2 text-[10px] font-extrabold uppercase tracking-wide text-white sm:text-xs">Proteção</p>
+        </div>
+        <div class="px-2 text-center">
+          <i data-lucide="clock-3" class="mx-auto h-5 w-5 text-brand-500 sm:h-6 sm:w-6"></i>
+          <p class="mt-2 text-[10px] font-extrabold uppercase tracking-wide text-white sm:text-xs">Durabilidade</p>
+        </div>
+        <div class="px-2 text-center">
+          <i data-lucide="sparkles" class="mx-auto h-5 w-5 text-brand-500 sm:h-6 sm:w-6"></i>
+          <p class="mt-2 text-[10px] font-extrabold uppercase tracking-wide text-white sm:text-xs">Acabamento</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produto -->
+    <section id="produto" class="scroll-mt-24 px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.9fr_1.1fr] lg:items-center lg:gap-16">
+        <div>
+          <p class="text-xs font-black uppercase tracking-[.22em] text-brand-500">Conheça a solução</p>
+          <h2 class="mt-3 text-3xl font-black leading-tight tracking-tight sm:text-4xl">Um detalhe que faz a diferença na cobertura.</h2>
+          <p class="mt-4 text-sm leading-7 text-zinc-400 sm:text-base">
+            Desenvolvida para aplicação em coberturas metálicas, a Tampa Protetora ajuda a compor um acabamento mais uniforme e profissional na região dos parafusos.
+          </p>
+          <a href="./Sobre.html" class="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-extrabold text-brand-400 hover:text-brand-300">
+            Saiba mais sobre o produto <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <article class="rounded-2xl border border-white/10 bg-ink-900 p-5">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-500/10 text-brand-500"><i data-lucide="layers" class="h-5 w-5"></i></span>
+            <h3 class="mt-4 font-extrabold">Aço Galvalume</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Material pensado para aplicações em coberturas metálicas.</p>
+          </article>
+          <article class="rounded-2xl border border-white/10 bg-ink-900 p-5">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-500/10 text-brand-500"><i data-lucide="palette" class="h-5 w-5"></i></span>
+            <h3 class="mt-4 font-extrabold">Opções de cores</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Consulte as opções disponíveis para combinar com seu projeto.</p>
+            <a href="./Cores.html" class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-400">Ver cores <i data-lucide="arrow-right" class="h-3 w-3"></i></a>
+          </article>
+          <article class="rounded-2xl border border-white/10 bg-ink-900 p-5">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-500/10 text-brand-500"><i data-lucide="wrench" class="h-5 w-5"></i></span>
+            <h3 class="mt-4 font-extrabold">Instalação prática</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Confira as orientações de aplicação e instalação.</p>
+            <a href="./Instalação.html" class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-400">Como instalar <i data-lucide="arrow-right" class="h-3 w-3"></i></a>
+          </article>
+          <article class="rounded-2xl border border-white/10 bg-ink-900 p-5">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-500/10 text-brand-500"><i data-lucide="clipboard-list" class="h-5 w-5"></i></span>
+            <h3 class="mt-4 font-extrabold">Dados técnicos</h3>
+            <p class="mt-2 text-sm leading-6 text-zinc-400">Acesse as especificações para avaliar seu projeto.</p>
+            <a href="./Especificações.html" class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-400">Ver especificações <i data-lucide="arrow-right" class="h-3 w-3"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Para parceiros -->
+    <section class="px-4 pb-16 sm:px-6 sm:pb-20 lg:px-8">
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[28px] border border-brand-500/25 bg-gradient-to-br from-brand-500/15 via-ink-900 to-ink-900 p-6 sm:p-10 lg:p-12">
+        <div class="absolute -right-12 -top-16 h-56 w-56 rounded-full bg-brand-500/10 blur-3xl"></div>
+        <div class="relative grid gap-7 lg:grid-cols-[1fr_auto] lg:items-center">
+          <div>
+            <p class="text-xs font-black uppercase tracking-[.2em] text-brand-400">Seja nosso parceiro</p>
+            <h2 class="mt-3 max-w-2xl text-2xl font-black leading-tight sm:text-4xl">Sua loja pode ter ED Calhas no catálogo.</h2>
+            <p class="mt-3 max-w-2xl text-sm leading-7 text-zinc-300 sm:text-base">Entre em contato diretamente com a fábrica e conheça as opções para revenda e fornecimento.</p>
+          </div>
+          <a href="./Revenda.html" class="inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-brand-500 px-6 py-4 text-sm font-black text-black transition hover:bg-brand-400">
+            Conhecer revenda <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="border-t border-white/10 bg-ink-900 px-4 py-14 text-center sm:px-6 sm:py-16">
+      <div class="mx-auto max-w-3xl">
+        <p class="text-xs font-black uppercase tracking-[.22em] text-brand-500">ED Calhas • Direto da fábrica</p>
+        <h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Vamos conversar sobre seu projeto?</h2>
+        <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">Fale com nossa equipe e solicite informações sobre produtos, kits e fornecimento.</p>
+        <a href="https://wa.me/5511953991435?text=Olá, vim pelo site, gostaria de mais informações sobre a Tampa Protetora de Parafuso."
+           target="_blank" rel="noopener noreferrer"
+           class="orange-shadow mt-7 inline-flex min-h-14 w-full max-w-sm items-center justify-center gap-2 rounded-2xl bg-brand-500 px-6 text-sm font-black text-black transition hover:bg-brand-400">
+          <i data-lucide="message-circle" class="h-5 w-5"></i> Chamar no WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="safe-bottom border-t border-white/10 bg-ink-950 px-4 py-7 sm:px-6">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./Logo.png" alt="ED Calhas" class="h-8 w-auto max-w-[68px] object-contain">
+        <span class="text-sm font-black tracking-widest">ED <span class="text-brand-500">CALHAS</span></span>
+      </a>
+      <p class="text-[11px] leading-5 text-zinc-500">© 2026 ED Calhas. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Atalho fixo para WhatsApp no celular -->
+  <a href="https://wa.me/5511953991435?text=Olá, vim pelo site, gostaria de mais informações sobre a Tampa Protetora de Parafuso."
+     target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-4 right-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-brand-500 text-black shadow-[0_8px_30px_rgba(249,115,22,.35)] transition hover:scale-105 sm:bottom-6 sm:right-6"
+     aria-label="Fale com a ED Calhas pelo WhatsApp">
+    <i data-lucide="message-circle" class="h-6 w-6"></i>
+  </a>
+
+  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const opening = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(opening));
+      menuBtn.innerHTML = opening
+        ? '<i data-lucide="x" class="h-5 w-5"></i>'
+        : '<i data-lucide="menu" class="h-5 w-5"></i>';
+      lucide.createIcons();
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.innerHTML = '<i data-lucide="menu" class="h-5 w-5"></i>';
+        lucide.createIcons();
+      });
+    });
+  </script>
+</body>
+</html>
